@@ -3,6 +3,10 @@ project:
   output-dir: docs
 
 website:
+  site-url: https://mcreal82.github.io/
+  description: "Marco Reale – Climate and Ocean Scientist at OGS,
+    specialising in regional Earth system modelling,
+    ocean-atmosphere interactions and climate extremes."
   title: "Marco Reale"
   search: false
   navbar:
