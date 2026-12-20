@@ -1,0 +1,61 @@
+---
+title: "Projects & HPC"
+---
+
+## Research projects & international initiatives
+
+**Horizon Europe**
+
+## RIVIERADE
+
+Decadal predictions and multi-decadal climate projections for resilient European seas and coasts.
+
+[Project website ↗](https://rivierade.eu/){rel="noopener noreferrer"}
+
+**PNRR**
+
+## RETURN
+
+Climate and environmental risks; Task 3.3 coordination within Spoke VS4 -- Environmental Degradation.
+
+[Project website ↗](https://www.ogs.it/en/projects/return){rel="noopener noreferrer"}
+
+**PNRR**
+
+## TeRABIT
+
+Regional Earth system modelling in the Mediterranean and Adriatic within a national research computing and data infrastructure initiative.
+
+[Project website ↗](https://www.ogs.it/it/progetti/terabit){rel="noopener noreferrer"}
+
+**PNRR**
+
+## ICSC -- Spoke 4: Earth & Climate
+
+High-performance computing and advanced numerical modelling for Earth and climate sciences.
+
+[Project website ↗](https://www.ogs.it/it/progetti/icsc){rel="noopener noreferrer"}
+
+**International scientific initiative**
+
+## Med-CORDEX
+
+Coordinated regional climate modelling experiments over the Mediterranean; Steering Committee member.
+
+[Initiative website ↗](https://med-cordex.github.io/){rel="noopener noreferrer"}
+
+## HPC projects as Principal Investigator
+
+**PI · 2024--2026**
+
+## Mediterranean and Adriatic Sea Climate Simulations (MEDCLISS)
+
+ICSC computational research project · 4 million allocated computing hours.
+
+**PI · 2025--2026**
+
+## Adriatic Region Long-Term Climate Simulations (ANTON)
+
+ISCRA-B computational research project · 4 million allocated computing hours.
+
+**PI · 2025--2026**

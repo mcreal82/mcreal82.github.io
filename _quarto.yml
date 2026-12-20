@@ -1,0 +1,33 @@
+project:
+  type: website
+  output-dir: docs
+
+website:
+  title: "Marco Reale"
+  search: false
+  navbar:
+    left:
+      - href: index.qmd
+        text: Home
+      - research.qmd
+      - publications.qmd
+      - datasets.qmd
+      - leadership.qmd
+      - projects.qmd
+      - academic.qmd
+      - media.qmd
+      - personal.qmd
+    right:
+      - contact.qmd
+  page-footer:
+    left: "© 2026 Marco Reale · Personal academic website"
+    right:
+      - privacy.qmd
+      - disclaimer.qmd
+
+format:
+  html:
+    theme: cosmo
+    css: styles.css
+    toc: true
+    include-in-header: header.html

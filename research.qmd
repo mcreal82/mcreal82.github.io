@@ -1,0 +1,39 @@
+---
+title: "Research"
+---
+
+**01 / RESEARCH**
+
+## Regional Earth System Modelling
+
+Coupled regional modelling with RegCM and MITgcm; interactions among atmosphere, ocean, hydrology and biogeochemistry.
+
+**02 / RESEARCH**
+
+## Convection-permitting modelling
+
+High-resolution simulations of regional climate and precipitation extremes.
+
+**03 / RESEARCH**
+
+## Air--sea interactions
+
+Ocean feedbacks, atmospheric forcing and the role of mesoscale ocean dynamics.
+
+**04 / RESEARCH**
+
+## Climate dynamics & extremes
+
+Extratropical cyclone tracking, storm diagnostics and climate variability.
+
+**05 / RESEARCH**
+
+## Marine biogeochemistry
+
+Marine ecosystem responses to changing climate conditions.
+
+**06 / RESEARCH**
+
+## Computational climate science
+
+High-performance computing and model coupling.

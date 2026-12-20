@@ -1,0 +1,24 @@
+---
+title: "Datasets"
+---
+
+Research data products developed or co-developed through collaborative climate and ocean modelling research.
+
+## Published datasets
+
+**2023 · MedCyclones · Collaborative dataset**
+
+## Mediterranean cyclone reference tracks (1979--2020)
+
+Composite tracks combining multiple cyclone detection and tracking methods applied to ERA5.
+
+[Dataset supplement ↗](https://doi.org/10.5194/wcd-4-639-2023-supplement){rel="noreferrer"} · [Associated publication ↗](https://doi.org/10.5194/wcd-4-639-2023){rel="noreferrer"}
+
+**2022 · CLIMA 100 · Collaborative dataset**
+
+## Mediterranean Sea CMIP5 projections -- Biogeochemistry (2005-2100)
+
+Marine biogeochemical climate projections for RCP4.5 and RCP8.5, associated with Reale et al. (2022).
+
+[Dataset ↗](https://dds.cmcc.it/#/dataset/medsea-cmip5-projections-biogeochemistry){rel="noreferrer"} · [Associated publication ↗](https://doi.org/10.5194/bg-19-4035-2022){rel="noreferrer"}
+

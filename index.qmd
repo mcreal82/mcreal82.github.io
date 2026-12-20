@@ -1,0 +1,56 @@
+---
+title: "Marco Reale, PhD"
+subtitle: "Climate & Ocean Scientist · Climate Modeller"
+---
+
+:::: {.columns}
+::: {.column width="30%"}
+![At ICRC-CORDEX 2019 Beijing, China](images/portrait.jpg){width="100%"}
+
+**Research Scientist · OGS**  
+Trieste, Italy
+
+[Contact me](mailto:mreale@ogs.it)
+
+[Google Scholar ↗](https://scholar.google.com/citations?user=9QIyYvIAAAAJ){rel="noopener noreferrer"}\
+[ORCID ↗](https://orcid.org/0000-0003-1004-8203){rel="noopener noreferrer"}\
+[Scopus ↗](https://www.scopus.com/authid/detail.uri?authorId=55671812200){rel="noopener noreferrer"}\
+[ResearchGate ↗](https://www.researchgate.net/profile/Marco-Reale-2){rel="noopener noreferrer"}\
+[LinkedIn ↗](https://www.linkedin.com/in/marco-reale-climate/){rel="noopener noreferrer"}\
+[Web of Science ↗](https://www.webofscience.com/wos/author/record/AAK-6441-2020){rel="noopener noreferrer" target="_blank"}\
+[OpenAlex ↗](https://openalex.org/A5090979445){rel="noopener noreferrer" target="_blank"}\
+[Wikidata ↗](https://www.wikidata.org/wiki/Q57454450){rel="noopener noreferrer" target="_blank"}\
+[OGS institutional profile ↗](https://www.ogs.it/it/users/marco-reale){rel="noopener noreferrer"}
+ 
+:::
+::: {.column width="70%"}
+I am a climate and ocean scientist at the National Institute of Oceanography and Applied Geophysics-OGS, working at the interface of atmospheric dynamics, oceanography and computational science.
+
+My research develops coupled regional Earth system models to investigate climate variability, air--sea feedbacks, extreme events and marine biogeochemical responses. I contribute to international climate modelling coordination through Med-CORDEX and CORDEX.
+
+- **16+** years in research
+- **3** scientific awards
+- **2** Associate Professor qualifications
+
+## Latest news
+
+**December 2026 · OCB**
+
+### [When storms meet the Mediterranean carbon sink ↗](https://www.us-ocb.org/when-storms-meet-the-mediterranean-carbon-sink/){rel="noopener noreferrer" target="_blank"}
+
+Science highlight published by the Ocean Carbon & Biogeochemistry programme on the link between winter storms and enhanced Mediterranean Sea CO₂ uptake.
+
+**December 2026**
+
+### Regional Earth system modelling
+
+Manuscript submitted to Geoscientific Model Development.
+
+**2027 · Upcoming**
+
+### CPM2027
+
+Oral presentation accepted for the convection-permitting modelling conference in Australia.
+
+:::
+::::

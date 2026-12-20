@@ -1,0 +1,24 @@
+:root { --bs-primary: #176b91; --bs-link-color: #176b91; }
+.navbar { background: #112b40 !important; }
+.navbar .navbar-brand, .navbar .nav-link { color: #fff !important; }
+h1, h2, h3 { color: #112b40; }
+.column img { border-radius: .6rem; }
+.columns > .column:first-child {
+  padding-right: 2rem;
+  box-sizing: border-box;
+}
+
+.column img {
+  border-radius: 12px;
+}
+
+@media (max-width: 768px) {
+  .columns {
+    display: block;
+  }
+
+  .columns > .column {
+    width: 100% !important;
+    padding: 0;
+  }
+}

@@ -1,0 +1,358 @@
+---
+title: "Publications"
+---
+
+Journal articles, book chapters and research reports. Listed by publication year and topic.
+
+**2026 · Ocean science / Climate dynamics**
+
+## On the drivers of Marine Cold Spells in the Mediterranean Sea
+
+Darmaraki, Reale, Waldman and Metheniti · Ocean Science, 22, 3937--3957
+
+[Read article / DOI ↗](https://doi.org/10.5194/os-22-3937-2026){rel="noopener noreferrer"}
+
+**2026 · Climate dynamics**
+
+## Synoptic features driving the CO₂ sink in the Mediterranean Sea in winter
+
+Reale et al. · Journal of Geophysical Research: Atmospheres
+
+[Read article / DOI ↗](https://doi.org/10.1029/2025JD044310){rel="noopener noreferrer"}
+
+**2026 · Atmospheric science / Biogeochemistry**
+
+## The response of the physical and biogeochemical marine environment to the passage of Mediterranean cyclones in the presence of eddies, gyres, and marine heat wave
+
+Jangir et al. · Journal of Geophysical Research: Oceans
+
+[Read article / DOI ↗](https://doi.org/10.1029/2025JC023151){rel="noopener noreferrer"}
+
+**2026 · Climate impacts & risks**
+
+## Invited perspective: Uncertainties in natural systems may be uncomfortable, but ignoring them would be absurd
+
+Marzocchi, Montanari and the RETURN-uncertainty task force · Natural Hazards and Earth System Sciences, 26, 4861 (group authorship; Marco Reale is a task force member)
+
+[Read article / DOI ↗](https://doi.org/10.5194/nhess-26-4861-2026){rel="noopener noreferrer"}
+
+**2025 · Climate dynamics**
+
+## Response of early winter precipitation and storm activity in the North Atlantic--European--Mediterranean region to Indian Ocean SST variability
+
+Reale et al. · Geophysical Research Letters
+
+[Read article / DOI ↗](https://doi.org/10.1029/2025GL116732){rel="noopener noreferrer"}
+
+**2025 · Climate dynamics**
+
+## CYCLOPs: a Unified Framework for Surface Flux-Driven Cyclones Outside the Tropics
+
+Emanuel et al. · Weather and Climate Dynamics
+
+[Read article / DOI ↗](https://doi.org/10.5194/wcd-6-901-2025){rel="noopener noreferrer"}
+
+**2025 · Ocean and atmospheric science**
+
+## A multiobservation analysis of the 2017 dense water formation events: Climate change, bottom density currents, and Adriatic-Ionian sea circulation (Mediterranean Sea)
+
+Martellucci et al. · Journal of Geophysical Research: Oceans
+
+[Read article / DOI ↗](https://doi.org/10.1029/2024JC022306){rel="noopener noreferrer"}
+
+**2025 · Ocean sciences**
+
+## Landscape-Mediated Effects of Climate Change on Metacommunities Inhabiting Mediterranean Seagrass
+
+Baldan et al. · Journal of Biogeography, e70105
+
+[Read article / DOI ↗](https://doi.org/10.1111/jbi.70105){rel="noopener noreferrer"}
+
+**2024 · Biogeochemistry and Marine ecology **
+
+## Future distribution of demersal species in a warming Mediterranean sub-basin
+
+Panzeri et al. · Frontiers in Marine Science, 11, 1308325
+
+[Read article / DOI ↗](https://doi.org/10.3389/fmars.2024.1308325){rel="noopener noreferrer"}
+
+**2024 · Ocean science / Biogeochemistry**
+
+## A high-resolution climatological study of explosive cyclones in the Mediterranean region: Frequency, intensity and synoptic drivers
+
+Carniel et al. · Quarterly Journal of the Royal Meteorological Society
+
+[Read article / DOI ↗](https://doi.org/10.1002/qj.4889){rel="noopener noreferrer"}
+
+**2024 · Atmospheric sciences**
+
+## Anomalous 2022 deep-water formation and intense phytoplankton bloom in the Cretan area
+
+Teruzzi et al. · State of the Planet, Copernicus Ocean State Report 8
+
+[Read article / DOI ↗](https://doi.org/10.5194/sp-4-osr8-15-2024){rel="noopener noreferrer"}
+
+**2023 · Climate impacts & risks**
+
+## Waters that Divide: Climate Refugees and Sea Barriers
+
+Rolli, Reale, Massolino et al. · Development
+
+[Read article / DOI ↗](https://doi.org/10.1057/s41301-023-00368-1){rel="noopener noreferrer"}
+
+**2023 · Climate Sciences**
+
+## Identifying priority areas for spatial management of mixed fisheries using ensemble of multi-species distribution models
+
+Panzeri et al. · Fish and Fisheries
+
+[Read article / DOI ↗](https://doi.org/10.1111/faf.12802){rel="noopener noreferrer"}
+
+**2023 · Marine ecology**
+
+## A case study of impacts of an extreme weather system on the Mediterranean Sea circulation features: Medicane Apollo (2021)
+
+Menna, Martellucci, Reale et al. · Scientific Reports, 13, 3870
+
+[Read article / DOI ↗](https://doi.org/10.1038/s41598-023-29942-w){rel="noopener noreferrer"}
+
+**2023 · Climate dynamics**
+
+## A composite approach to produce reference datasets for extratropical cyclone tracks: application to Mediterranean cyclones
+
+Flaounas et al. · Weather and Climate Dynamics, 4, 639--661
+
+[Read article / DOI ↗](https://doi.org/10.5194/wcd-4-639-2023){rel="noopener noreferrer"}
+
+**2022 · Biogeochemistry / Climate dynamics**
+
+## Winter fertilization in the Mediterranean Sea euphotic layer and its relationship with Northern Hemisphere large scale synoptic patterns
+
+Reale, Cossarini, Salon, Di Biagio, Teruzzi, Coidessa and Clementi · Copernicus Ocean State Report 6, Journal of Operational Oceanography
+
+[Read article / DOI ↗](https://doi.org/10.1080/1755876X.2022.2095169){rel="noopener noreferrer"}
+
+**2022 · Biogeochemistry**
+
+## Acidification, deoxygenation, and nutrient and biomass declines in a warming Mediterranean Sea
+
+Reale, Cossarini, Lazzari, Lovato, Bolzon, Masina, Solidoro and Salon · Biogeosciences, 19, 4035--4065
+
+[Read article / DOI ↗](https://doi.org/10.5194/bg-19-4035-2022){rel="noopener noreferrer"}
+
+**2022 · Climate dynamics / Earth system modelling**
+
+## Assessment of the RegCM4-CORDEX-CORE performance in simulating cyclones affecting the western coast of South America
+
+Crespo et al. · Climate Dynamics
+
+[Read article / DOI ↗](https://doi.org/10.1007/s00382-022-06419-6){rel="noopener noreferrer"}
+
+**2022 · Climate dynamics**
+
+## Mediterranean cyclones: current knowledge and open questions on dynamics, prediction, climatology and impacts
+
+Flaounas et al. · Weather and Climate Dynamics, 3, 173--208
+
+[Read article / DOI ↗](https://doi.org/10.5194/wcd-3-173-2022){rel="noopener noreferrer"}
+
+**2021 · Climate dynamics / Earth system modelling**
+
+## Future projections of Mediterranean cyclone characteristics using the Med-CORDEX ensemble of coupled regional climate system models
+
+Reale et al. · Climate Dynamics
+
+[Read article / DOI ↗](https://doi.org/10.1007/s00382-021-06018-x){rel="noopener noreferrer"}
+
+**2021 · Climate dynamics / Earth system modelling**
+
+## Future changes in winter explosive cyclones over the Southern Hemisphere domains from the CORDEX-CORE ensemble
+
+Reboita et al. · Climate Dynamics
+
+[Read article / DOI ↗](https://doi.org/10.1007/s00382-021-05867-w){rel="noopener noreferrer"}
+
+**2021 · Ocean science / Climate dynamics / Climate impacts & risks**
+
+## Extreme floods of Venice: characteristics, dynamics, past and future evolution
+
+Lionello et al. · Natural Hazards and Earth System Sciences, 21, 2705--2731
+
+[Read article / DOI ↗](https://doi.org/10.5194/nhess-21-2705-2021){rel="noopener noreferrer"}
+
+**2021 · Ocean science**
+
+## Copernicus Marine Service Ocean State Report, Issue 5
+
+von Schuckmann et al. (eds.) · Journal of Operational Oceanography
+
+[Read article / DOI ↗](https://doi.org/10.1080/1755876X.2021.1946240){rel="noopener noreferrer"}
+
+**2021 · Climate dynamics / Earth system modelling**
+
+## Future projections in tropical cyclone activity over multiple CORDEX domains from RegCM4 CORDEX-CORE simulations
+
+Torres-Alavez et al. · Climate Dynamics
+
+[Read article / DOI ↗](https://doi.org/10.1007/s00382-021-05728-6){rel="noopener noreferrer"}
+
+**2020 · Climate dynamics / Earth system modelling**
+
+## Future Changes in the Wintertime Cyclonic Activity over the CORDEX-CORE Southern Hemisphere domains in a Multi-Model Approach
+
+Reboita, Reale et al. · Climate Dynamics
+
+[Read article / DOI ↗](https://doi.org/10.1007/s00382-020-05317-z){rel="noopener noreferrer"}
+
+**2020 · Biogeochemistry / Climate dynamics**
+
+## Influence of large-scale atmospheric circulation patterns on nutrients dynamics in the Mediterranean Sea in the extended winter season (October-March) 1961-1999
+
+Reale, Salon, Somot, Solidoro, Giorgi, Cossarini, Lazzari, Crise and Sevault · Climate Research
+
+[Read article / DOI ↗](https://doi.org/10.3354/cr01620){rel="noopener noreferrer"}
+
+**2020 · Earth system modelling / Ocean science / Biogeochemistry**
+
+## The Regional Earth System Model RegCM-ES: Evaluation of the Mediterranean climate and marine biogeochemistry
+
+Reale, Giorgi, Solidoro, Di Biagio, Di Sante, Mariotti, Farneti and Sannino · Journal of Advances in Modeling Earth Systems, 12, e2019MS001812
+
+[Read article / DOI ↗](https://doi.org/10.1029/2019MS001812){rel="noopener noreferrer"}
+
+**2019 · Ocean science / Climate dynamics**
+
+## The effect of cyclones crossing the Mediterranean region on sea level anomalies on the Mediterranean Sea coast
+
+Lionello, Conte and Reale · Natural Hazards and Earth System Sciences, 19, 1541--1564
+
+[Read article / DOI ↗](https://doi.org/10.5194/nhess-19-1541-2019){rel="noopener noreferrer"}
+
+**2019 · Climate dynamics**
+
+## A Global Climatology of Explosive Cyclones using a Multi-Tracking Approach
+
+Reale, Liberato, Lionello, Pinto, Salon and Ulbrich · Tellus A, 71, 1611340
+
+[Read article / DOI ↗](https://doi.org/10.1080/16000870.2019.1611340){rel="noopener noreferrer"}
+
+**2018 · Climate dynamics / Earth system modelling**
+
+## Assessment of an ensemble of ocean--atmosphere coupled and uncoupled regional climate models to reproduce the climatology of Mediterranean cyclones
+
+Flaounas et al. · Climate Dynamics
+
+[Read article / DOI ↗](https://doi.org/10.1007/s00382-016-3398-7){rel="noopener noreferrer"}
+
+**2017 · Ocean science**
+
+## Unexpected covariant behavior of Aegean and Ionian Seas in the period 1987--2008
+
+Reale, Salon, Crise, Farneti, Mosetti and Sannino · Journal of Geophysical Research: Oceans
+
+[Read article / DOI ↗](https://doi.org/10.1002/2017JC012983){rel="noopener noreferrer"}
+
+**2017 · Earth system modelling**
+
+## Description and evaluation of the Earth System Regional Climate Model (RegCM-ES)
+
+Sitz et al. · Journal of Advances in Modeling Earth Systems
+
+[Read article / DOI ↗](https://doi.org/10.1002/2017MS000933){rel="noopener noreferrer"}
+
+**2016 · Ocean science**
+
+## A process study of the Adriatic-Ionian System baroclinic dynamics
+
+Reale, Crise, Farneti and Mosetti · Journal of Geophysical Research: Oceans, 121, 5872--5887
+
+[Read article / DOI ↗](https://doi.org/10.1002/2016JC011763){rel="noopener noreferrer"}
+
+**2016 · Climate dynamics**
+
+## Objective Climatology of Cyclones in the Mediterranean Region: a consensus view among methods with different system identification and tracking criteria
+
+Lionello et al. · Tellus A
+
+**2013 · Climate dynamics**
+
+## Are Greenhouse Gas Signals of Northern Hemisphere winter extra-tropical cyclone activity dependent on the identification and tracking algorithm?
+
+Ulbrich et al. · Meteorologische Zeitschrift, 22, 61--68
+
+**2013 · Climate dynamics**
+
+## IMILAST -- a community effort to intercompare extratropical cyclone detection and tracking algorithms: assessing method-related uncertainties
+
+Neu et al. · Bulletin of the American Meteorological Society, 94, 529--547
+
+[Read article / DOI ↗](https://doi.org/10.1175/BAMS-D-11-00154.1){rel="noopener noreferrer"}
+
+**2013 · Climate impacts & risks**
+
+## Sensitivity of typical Mediterranean crops to past and future evolution of seasonal temperature and precipitation in Apulia
+
+Lionello, Congedi, Reale, Scarascia and Tanzarella · Regional Environmental Change
+
+[Read article / DOI ↗](https://doi.org/10.1007/s10113-013-0482-y){rel="noopener noreferrer"}
+
+**2013 · Climate dynamics**
+
+## Synoptic climatology of winter intense precipitation events along the Mediterranean coasts
+
+Reale and Lionello · Natural Hazards and Earth System Sciences, 13, 1707--1722
+
+[Read article / DOI ↗](https://doi.org/10.5194/nhess-13-1707-2013){rel="noopener noreferrer"}
+
+**2013 · Climate impacts & risks**
+
+## Introduction
+
+Agnew et al. · Regional Assessment of Climate Change in the Mediterranean, Springer, pp. 3--21
+
+**2013 · Climate impacts & risks**
+
+## Climate Impact Assessments
+
+Hemming et al. · Regional Assessment of Climate Change in the Mediterranean, Springer, pp. 61--104
+
+**2013 · Climate impacts & risks**
+
+## Integration of the Climate Impact Assessments with Future Projections
+
+Goodess et al. · Regional Assessment of Climate Change in the Mediterranean, Springer, pp. 105--162
+
+**2013 · Climate impacts & risks**
+
+## Synthesis and the Assessment of Adaptation Measures
+
+Goodess et al. · Regional Assessment of Climate Change in the Mediterranean, Springer, pp. 163--201
+
+**2012 · Climate dynamics**
+
+## Introduction: Mediterranean Climate---Background Information
+
+Lionello et al. · The Climate of the Mediterranean Region: From the Past to the Future, Elsevier
+
+[Read article / DOI ↗](https://doi.org/10.1016/B978-0-12-416042-2.00012-4){rel="noopener noreferrer"}
+
+**2011 · Climate dynamics**
+
+## Cyclone climatology in the Mediterranean region: comparison of two existing algorithms for cyclone tracking
+
+Reale · ESF-MedCLIVAR final report (non-peer-reviewed)
+
+**2011 · Climate impacts & risks**
+
+## Information sheet on biogeophysical and social vulnerability indicators for the CIRCE rural case studies: Apulia, Italy
+
+Reale and Lionello · CIRCE report (non-peer-reviewed)
+
+**2011 · Climate impacts & risks**
+
+## Information sheet on future climate and impacts for the CIRCE rural case studies: Apulia, Italy
+
+Reale, Congedi, Tanzarella and Lionello · CIRCE report (non-peer-reviewed)
+
+[Previous website bibliography ↗](https://sites.google.com/view/marcoreale82/research-and-publications){.btn rel="noopener noreferrer"}[Google Scholar ↗](https://scholar.google.com/citations?user=9QIyYvIAAAAJ){rel="noopener noreferrer"}
+

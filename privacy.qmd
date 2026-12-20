@@ -1,0 +1,30 @@
+---
+title: "Privacy & Cookie Policy"
+---
+
+Last updated: 13 December 2026
+
+## Website owner and contact
+
+This personal academic website is maintained by Marco Reale, Trieste, Italy. For privacy enquiries or requests concerning personal data handled by the website owner, contact <mreale@ogs.it>.
+
+## Cookies and tracking
+
+The website does not use analytics, advertising, tracking cookies, fingerprinting or persistent browser storage. No registration or contact forms are provided.
+
+## Hosting and technical data
+
+The intended hosting provider is GitHub Pages. GitHub records and stores visitor IP addresses for security purposes and may process other technical data under its own privacy terms. For details about purposes, retention, international transfers and safeguards, see the [GitHub General Privacy Statement](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement){rel="noopener noreferrer"} and [GitHub Pages documentation](https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages){rel="noopener noreferrer"}.
+
+## Email correspondence
+
+If you contact the website owner by email, your address and message may be processed to respond to your enquiry, on the basis of the legitimate interest in handling professional correspondence (Article 6(1)(f) GDPR). Correspondence is retained only as long as needed for that purpose or applicable legal obligations. Email services may process correspondence as necessary for delivery and storage.
+
+## External links
+
+Links to publishers, academic profiles, social networks, Flickr and Spotify are ordinary hyperlinks, not embedded services. When you follow them, the destination may process personal data under its own privacy policy. This website requests that browsers do not send a referrer to those destinations.
+
+## Your rights
+
+Where applicable, you may request access, rectification, erasure, restriction or portability of your personal data and object to processing. Contact the website owner for data handled by the owner, or GitHub for data processed under its privacy statement. You may also lodge a complaint with the [Italian Data Protection Authority (Garante)](https://www.garanteprivacy.it/){rel="noopener noreferrer"} or another competent supervisory authority.
+
